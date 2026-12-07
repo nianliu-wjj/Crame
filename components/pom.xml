@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>io.nianliu.crema</groupId>
+        <artifactId>crema-parent</artifactId>
+        <version>1.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>crema-components</artifactId>
+    <packaging>jar</packaging>
+
+    <name>Crema Components Layer</name>
+    <description>组件层：基础输入、展示与集合/图表、反馈与弹层、导航、表单、动画转场组件及声明式 ImmediateView</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.nianliu.crema</groupId>
+            <artifactId>crema-style</artifactId>
+        </dependency>
+    </dependencies>
+</project>

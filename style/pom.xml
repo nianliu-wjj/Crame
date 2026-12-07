@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>io.nianliu.crema</groupId>
+        <artifactId>crema-parent</artifactId>
+        <version>1.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>crema-style</artifactId>
+    <packaging>jar</packaging>
+
+    <name>Crema Style Layer</name>
+    <description>样式与主题层：Flex/Grid/Wrap/Stack 布局、文本测量与排版、Java2D/Skia 渲染、SVG 解析与图像解码管线</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.nianliu.crema</groupId>
+            <artifactId>crema-behavior</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.jetbrains.skiko</groupId>
+            <artifactId>skiko-awt</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.jetbrains.skiko</groupId>
+            <artifactId>${skiko.runtime.artifact}</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.jetbrains.kotlin</groupId>
+            <artifactId>kotlin-stdlib</artifactId>
+        </dependency>
+    </dependencies>
+</project>
